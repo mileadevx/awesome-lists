@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   update-splunk-vuln-lookups:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     env:
       SCRIPT_PATH: Lists/Others/splunk/splunk_vuln_check.py
